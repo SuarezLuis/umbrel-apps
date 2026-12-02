@@ -4,7 +4,7 @@ name: LANscape
 tagline: See what's happening on your home network
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-lanscape/icon.svg
 category: networking
-version: "1.14.2"
+version: "1.14.3"
 port: 4545
 description: >-
   LANscape watches your home network from your Umbrel. Run speed tests on
@@ -34,9 +34,9 @@ gallery:
   - https://raw.githubusercontent.com/SuarezLuis/lanscape/master/docs/assets/gallery/7.jpg
   - https://raw.githubusercontent.com/SuarezLuis/lanscape/master/docs/assets/gallery/8.jpg
 releaseNotes: >-
-  Fixes network printers printing a page of junk text when the port scan
-  checked them: raw printing ports (9100-9107) are now only checked for being
-  open, never probed.
+  Fixes repeated "new open port" alerts: a port that a device skips answering
+  on for a scan or two (common with sleeping phones, tablets and Chromecasts)
+  now stays open, and only counts as closed after 3 missed scans in a row.
 environment:
   - name: RESET_PASSWORD
     services:
