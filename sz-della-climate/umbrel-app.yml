@@ -4,7 +4,7 @@ name: Della Climate
 tagline: Steer your mini-split from a sensor where you actually sit
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-della-climate/icon.svg
 category: automation
-version: "0.1.5"
+version: "0.1.6"
 port: 4646
 description: >-
   A mini-split measures the air at its indoor unit, up near the ceiling, so it
@@ -28,7 +28,8 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  Schedule: set a target and turn the unit on or off by time and day.
+  Tooltips explain each control. Clearer sweep names, and a Unit decides
+  airflow option for the unit's own default.
 dependencies: []
 path: ""
 defaultUsername: ""
