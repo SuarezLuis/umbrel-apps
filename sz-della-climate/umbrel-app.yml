@@ -4,7 +4,7 @@ name: Della Climate
 tagline: Steer your mini-split from a sensor where you actually sit
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-della-climate/icon.svg
 category: automation
-version: "0.1.8"
+version: "0.1.9"
 port: 4646
 description: >-
   A mini-split measures the air at its indoor unit, up near the ceiling, so it
@@ -28,8 +28,9 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  Take over also picks Cool or Heat for the room (Fan only at the target when
-  that option is on). Clearer Unit decides tooltips.
+  Redesigned page: status strip with the steering switch, power button, mode
+  buttons, fan slider, compact airflow and feature chips. Health, Anti-mildew
+  and Soft wind are remembered across mode changes.
 dependencies: []
 path: ""
 defaultUsername: ""
