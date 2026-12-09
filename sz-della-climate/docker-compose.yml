@@ -7,7 +7,7 @@ services:
       APP_PORT: 4646
 
   server:
-    image: ghcr.io/suarezluis/della-climate:0.1.6
+    image: ghcr.io/suarezluis/della-climate:0.1.7
     restart: on-failure
     init: true
     environment:
