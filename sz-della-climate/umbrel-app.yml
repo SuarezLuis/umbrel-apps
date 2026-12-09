@@ -12,7 +12,10 @@ description: >-
   reads an ESPHome temperature sensor where you sit and nudges the mini-split's
   setpoint one degree at a time until the room matches your target. It talks
   to the unit over your home network with Tuya's local protocol, so it keeps
-  working when the internet is down, and it never turns the unit on or off.
+  working when the internet is down. Steering never turns the unit on or off;
+  the app also has controls for power, mode, fan speed, vent swing and
+  position, sleep and the unit's other settings, and shows its fault codes
+  and filter alerts.
 
 
   You need the unit's Tuya local key (from the tinytuya wizard) and an ESPHome
@@ -25,7 +28,8 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  First version.
+  First version: room-sensor steering, plus controls for every setting the
+  unit offers.
 dependencies: []
 path: ""
 defaultUsername: ""
