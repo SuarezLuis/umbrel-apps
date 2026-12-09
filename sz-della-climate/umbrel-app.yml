@@ -4,7 +4,7 @@ name: Della Climate
 tagline: Steer your mini-split from a sensor where you actually sit
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-della-climate/icon.svg
 category: automation
-version: "0.1.2"
+version: "0.1.3"
 port: 4646
 description: >-
   A mini-split measures the air at its indoor unit, up near the ceiling, so it
@@ -28,8 +28,8 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  New optional setting: switch to fan only when nudging the setpoint isn't
-  enough, and back to cool or heat when the room drifts back.
+  The main card says who is in control. A setpoint change on the remote or
+  in another app pauses steering until you press Take over.
 dependencies: []
 path: ""
 defaultUsername: ""
