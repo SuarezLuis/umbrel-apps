@@ -4,7 +4,7 @@ name: Della Climate
 tagline: Steer your mini-split from a sensor where you actually sit
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-della-climate/icon.svg
 category: automation
-version: "0.1.10"
+version: "0.1.11"
 port: 4646
 description: >-
   A mini-split measures the air at its indoor unit, up near the ceiling, so it
@@ -28,9 +28,8 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  Controls match the Della Optima manual: Soft wind is now Cloud Air, unsupported
-  settings are gone, Eco/Sleep/fan speed follow the mode, and the setpoint stays
-  within the unit's 61-88°F range.
+  Steering switches between Cool and Heat on its own when the room ends up past your target on the wrong side (on by default, in Settings).
+  The status line now follows the mode, and the unit's setpoint and reading are labelled as the unit's.
 dependencies: []
 path: ""
 defaultUsername: ""
