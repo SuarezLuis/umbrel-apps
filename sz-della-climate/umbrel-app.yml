@@ -4,7 +4,7 @@ name: Della Climate
 tagline: Steer your mini-split from a sensor where you actually sit
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-della-climate/icon.svg
 category: automation
-version: "0.1.12"
+version: "0.1.13"
 port: 4646
 description: >-
   A mini-split measures the air at its indoor unit, up near the ceiling, so it
@@ -28,8 +28,7 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  The status line says what the unit is doing about the room (heating it up, cooling it down, or at your target).
-  Airflow lines are orange in Heat, white in fan only and blue when cooling.
+  When the room is far from the target, steering moves the setpoint by the size of the gap instead of one degree per check, so the unit catches up faster.
 dependencies: []
 path: ""
 defaultUsername: ""
