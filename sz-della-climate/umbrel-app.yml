@@ -4,7 +4,7 @@ name: Della Climate
 tagline: Steer your mini-split from a sensor where you actually sit
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-della-climate/icon.svg
 category: automation
-version: "0.1.14"
+version: "0.1.15"
 port: 4646
 description: >-
   A mini-split measures the air at its indoor unit, up near the ceiling, so it
@@ -28,8 +28,7 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  Outside temperature: add your town or zip code (or an outdoor sensor) in Settings to see it on the main card and the History chart.
-  Switching between cool and heat against the weather now needs twice the margin.
+  The Now card draws the room: outside beyond the wall, the room sensor, and the mini-split with its mode, setpoint and reading.
 dependencies: []
 path: ""
 defaultUsername: ""
