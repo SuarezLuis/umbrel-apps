@@ -4,7 +4,7 @@ name: Della Climate
 tagline: Steer your mini-split from a sensor where you actually sit
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-della-climate/icon.svg
 category: automation
-version: "0.1.18"
+version: "0.1.19"
 port: 4646
 description: >-
   A mini-split measures the air at its indoor unit, up near the ceiling, so it
@@ -28,7 +28,7 @@ repo: https://github.com/SuarezLuis/della-climate
 support: https://github.com/SuarezLuis/della-climate/issues
 gallery: []
 releaseNotes: >-
-  Steering starts each setpoint step past what the mini-split itself reads, so a unit whose sensor reads high in Heat starts heating on the first change.
+  Heat and cool stop on the first step once the room passes the target, and a missed weather read no longer lets the app switch to cooling on a cold day.
 dependencies: []
 path: ""
 defaultUsername: ""
