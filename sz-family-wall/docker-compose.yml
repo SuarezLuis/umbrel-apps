@@ -1,0 +1,18 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: sz-family-wall_server_1
+      APP_PORT: 4680
+      # The wall screen opens /wall without the Umbrel password; settings stay behind it
+      PROXY_AUTH_WHITELIST: "/wall,/wall/*,/assets/*,/favicon.svg,/api/wall,/api/wall/*"
+
+  server:
+    image: ghcr.io/suarezluis/family-wall:0.1.0
+    restart: on-failure
+    init: true
+    environment:
+      PORT: 4680
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
