@@ -4,7 +4,7 @@ name: Family Wall
 tagline: Your family's week, dinners and groceries on a kitchen screen
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-family-wall/icon.svg
 category: files
-version: "0.3.0"
+version: "0.4.0"
 port: 4680
 description: >-
   A wall board for the kitchen: everyone's Google calendars for the week in
@@ -23,7 +23,7 @@ repo: https://github.com/SuarezLuis/family-wall
 support: https://github.com/SuarezLuis/family-wall/issues
 gallery: []
 releaseNotes: >-
-  A family calendar kept on your Umbrel that the Wall agent can add events to, with reminders sent to Telegram and ntfy, and a feed phones can subscribe to. The wall's week no longer shrinks once you've added a calendar.
+  Events say whose they are (a family member list, each name in its own color) and carry notes. Repeating events, editing, and adding or changing events from the wall itself. Night hours dim the wall to a clock. Wall sees the last four weeks of meals for suggestions. Download and restore a backup from Settings.
 dependencies: []
 path: ""
 defaultUsername: ""
