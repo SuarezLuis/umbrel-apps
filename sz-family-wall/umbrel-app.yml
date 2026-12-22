@@ -1,0 +1,30 @@
+manifestVersion: 1
+id: sz-family-wall
+name: Family Wall
+tagline: Your family's week, dinners and groceries on a kitchen screen
+icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-family-wall/icon.svg
+category: files
+version: "0.1.0"
+port: 4680
+description: >-
+  A wall board for the kitchen: everyone's Google calendars for the week in
+  their own colors, the weather, countdowns to birthdays and trips, this
+  week's dinners and the grocery list. Open /wall on any screen with a
+  browser (a TV, a touch monitor, a cheap tablet); it needs no login, so the
+  wall device stays signed out of your Umbrel. Tap a day's dinner to set it
+  and tap a grocery to check it off. Calendars come in through each one's
+  secret iCal address and are read-only; the addresses stay on the signed-in
+  settings page.
+developer: SuarezLuis
+website: https://github.com/SuarezLuis/family-wall
+submitter: SuarezLuis
+submission: https://github.com/SuarezLuis/umbrel-apps
+repo: https://github.com/SuarezLuis/family-wall
+support: https://github.com/SuarezLuis/family-wall/issues
+gallery: []
+releaseNotes: >-
+  First release.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
