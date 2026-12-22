@@ -4,7 +4,7 @@ name: Family Wall
 tagline: Your family's week, dinners and groceries on a kitchen screen
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-family-wall/icon.svg
 category: files
-version: "0.1.0"
+version: "0.2.0"
 port: 4680
 description: >-
   A wall board for the kitchen: everyone's Google calendars for the week in
@@ -23,7 +23,7 @@ repo: https://github.com/SuarezLuis/family-wall
 support: https://github.com/SuarezLuis/family-wall/issues
 gallery: []
 releaseNotes: >-
-  First release.
+  A grocery list per store (set your stores in settings), lunch next to dinner, and Add a calendar no longer shows a blank page.
 dependencies: []
 path: ""
 defaultUsername: ""
