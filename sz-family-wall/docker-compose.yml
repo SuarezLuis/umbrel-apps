@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_WHITELIST: "/wall,/wall/*,/assets/*,/favicon.svg,/api/wall,/api/wall/*"
 
   server:
-    image: ghcr.io/suarezluis/family-wall:0.4.0
+    image: ghcr.io/suarezluis/family-wall:0.4.1
     restart: on-failure
     init: true
     environment:
