@@ -4,7 +4,7 @@ name: Family Wall
 tagline: Your family's week, dinners and groceries on a kitchen screen
 icon: https://raw.githubusercontent.com/SuarezLuis/umbrel-apps/master/sz-family-wall/icon.svg
 category: files
-version: "0.4.0"
+version: "0.4.1"
 port: 4680
 description: >-
   A wall board for the kitchen: everyone's Google calendars for the week in
@@ -23,7 +23,7 @@ repo: https://github.com/SuarezLuis/family-wall
 support: https://github.com/SuarezLuis/family-wall/issues
 gallery: []
 releaseNotes: >-
-  Events say whose they are (a family member list, each name in its own color) and carry notes. Repeating events, editing, and adding or changing events from the wall itself. Night hours dim the wall to a clock. Wall sees the last four weeks of meals for suggestions. Download and restore a backup from Settings.
+  Time, date and weather share one smaller line at the top, giving the week more room. Day columns no longer run off the screen when daily weather shows.
 dependencies: []
 path: ""
 defaultUsername: ""
